@@ -1,0 +1,1 @@
+Rule-based assistant upgrade. Supports activity advice, follow-up location and day, and forecast AQI when available. Not an LLM. Air quality and weather are estimates; no safety guarantees. Run python app.py and open http://127.0.0.1:5003. Some queries, locations and time windows remain unsupported.
